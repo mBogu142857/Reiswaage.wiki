@@ -14,4 +14,6 @@ The three figures on the right-hand side indicate the current results and analys
 
 ### All measurements done - what now?
 When all measurements were performed, or even in an intermediate state, the results can be stored via the 'Save' button as .csv or .xlsx file. 
-The app can be re-set to its initial state by the red-circle-arrow button in the top middle area. Beware, all data recorded so far will be lost!
+The app can be re-set to its initial state by the red-circle-arrow button in the top middle area. Beware, all data recorded so far will be lost! 
+
+Find the recorded data in the exported file and apply, e.g., a linear regression approach to estimate the individual elements' values. Analyze the residuals and find, how well your measuring device or you performed.
